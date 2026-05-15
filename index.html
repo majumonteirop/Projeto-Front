@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurguerExpress - Sistema Multicanal</title>
+</head>
+<body>
+
+    <div id="lgpd-banner">
+        <p>Utilizamos cookies e tratamos seus dados cadastrais para processar pedidos e acumular pontos de fidelidade em conformidade com a Lei Geral de Proteção de Dados (LGPD).</p>
+        <button id="btn-aceitar-lgpd">Aceitar Termos</button>
+        <button id="btn-recusar-lgpd">Recusar</button>
+    </div>
+
+    <header>
+        <h1>🍔 BurguerExpress</h1>
+        <div id="badge-canal">Canal: Carregando...</div>
+        
+        <nav id="navegacao-principal">
+            <button data-tela="cardapio">🛒 Cardápio</button>
+            <button data-tela="fidelidade">⭐ Fidelidade</button>
+            <button data-tela="status">⏳ Status</button>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+
+        <section id="tela-cardapio">
+            <h2>Cardápio do Dia - Unidade Centro</h2>
+
+            <div id="grid-produtos"></div>
+        </section>
+
+        <section id="tela-fidelidade">
+            <h2>Seu Programa de Recompensas</h2>
+            <div id="painel-pontos">
+                <p>Saldo Atual: <span id="saldo-pontos">150</span> Pontos</p>
+                <p>Benefício Disponível: 1 Batata Frita Grátis!</p>
+            </div>
+            <button id="btn-resgatar-recompensa">Resgatar Cupom de Desconto (-R$ 10,00)</button>
+        </section>
+
+        <section id="tela-checkout">
+            <h2>Resumo do seu Pedido</h2>
+            <div id="detalhes-carrinho"></div>
+            
+            <h3>Selecione a Forma de Pagamento</h3>
+
+            <button id="btn-pagamento-externo">Simular Pagamento via PIX (Gateway Externo)</button>
+        </section>
+
+        <section id="tela-status">
+            <h2>Acompanhe seu Pedido</h2>
+            <div id="rastreador-cozinha">
+                <p>Status Atual: <span id="status-texto">Nenhum pedido em andamento</span></p>
+                <div id="barra-progresso-container">
+                    <div id="barra-progresso-preenchimento"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+<div<section class="login-container">
+
+    <div class="login-box">
+
+        <h1>Acesse sua Conta</h1>
+        <p>Faça login para continuar seus pedidos.</p>
+
+        <form>
+
+            <label>E-mail</label>
+            <input type="email" placeholder="Digite seu e-mail">
+
+            <label>Senha</label>
+            <input type="password" placeholder="Digite sua senha">
+
+            <button type="submit">Entrar</button>
+
+        </form>
+
+        <div class="login-links">
+            <a href="#">Esqueci minha senha</a>
+        </div>
+
+    </div>
+
+</section>
+</div>
+
+<!-- CARRINHO -->
+<section class="cart-container">
+
+    <div class="cart-box">
+
+        <h2>🛒 Carrinho de Pedidos</h2>
+
+        <div id="cart-items">
+            <p class="empty-cart">Seu carrinho está vazio.</p>
+        </div>
+
+        <div class="cart-total">
+            Total: <span id="cart-total">R$ 0.00</span>
+        </div>
+
+        <button id="finish-order">
+            Finalizar Pedido
+        </button>
+        
+        
+
+    </div>
+
+</section>
+
+
+
+</body>
+</html>
